@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forge & Logic — AI Sales Agents & Web Development</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:-apple-system,system-ui,sans-serif;background:#0a0a12;color:#e0e0e0;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+        .bg-glow{position:fixed;top:-30%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(120,50,200,.12),transparent 70%);pointer-events:none;z-index:0}
+        .bg-glow2{position:fixed;bottom:-30%;left:-20%;width:500px;height:500px;background:radial-gradient(circle,rgba(200,150,50,.08),transparent 70%);pointer-events:none;z-index:0}
+        .container{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:60px 24px;flex:1}
+        nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:80px}
+        .logo{font-size:22px;font-weight:700;letter-spacing:-.5px}
+        .logo span{color:#a855f7}
+        .logo em{font-style:normal;color:#f59e0b}
+        nav a{color:#a0a0b0;text-decoration:none;font-size:14px;transition:color .2s}
+        nav a:hover{color:#fff}
+        .hero{margin-bottom:80px}
+        .hero h1{font-size:48px;font-weight:700;line-height:1.15;margin-bottom:16px;letter-spacing:-1px}
+        .hero h1 span{background:linear-gradient(135deg,#a855f7,#f59e0b);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+        .hero p{font-size:18px;color:#888;max-width:600px;margin-bottom:32px}
+        .btn{display:inline-block;background:linear-gradient(135deg,#a855f7,#7c3aed);color:#fff;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s}
+        .btn:hover{transform:translateY(-1px);box-shadow:0 8px 30px rgba(168,85,247,.3)}
+        .btn-outline{background:transparent;border:1px solid #333;color:#e0e0e0;margin-left:12px}
+        .btn-outline:hover{box-shadow:none;border-color:#a855f7;color:#a855f7}
+        .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-bottom:80px}
+        .card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:28px;transition:border-color .3s}
+        .card:hover{border-color:rgba(168,85,247,.2)}
+        .card-icon{font-size:28px;margin-bottom:12px}
+        .card h3{font-size:17px;margin-bottom:8px;color:#fff}
+        .card p{font-size:14px;color:#888;line-height:1.7}
+        .process{margin-bottom:80px;text-align:center}
+        .process h2{font-size:28px;margin-bottom:40px;color:#fff}
+        .process h2 span{color:#a855f7}
+        .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
+        .step{padding:20px}
+        .step-num{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#a855f7,#7c3aed);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-weight:700;font-size:14px}
+        .step h4{font-size:15px;margin-bottom:6px;color:#fff}
+        .step p{font-size:13px;color:#777}
+        .contact{text-align:center;padding:40px;border:1px solid rgba(255,255,255,.06);border-radius:12px;background:rgba(255,255,255,.02);margin-bottom:60px}
+        .contact h2{font-size:24px;margin-bottom:8px;color:#fff}
+        .contact p{color:#888;font-size:15px;margin-bottom:24px}
+        .contact a{color:#a855f7;text-decoration:none;font-size:16px}
+        .contact a:hover{text-decoration:underline}
+        footer{text-align:center;padding:20px 0;font-size:13px;color:#555;border-top:1px solid rgba(255,255,255,.04)}
+        @media(max-width:600px){
+            .hero h1{font-size:32px}
+            nav{margin-bottom:40px}
+            .container{padding:30px 16px}
+            .btn{display:block;text-align:center}
+            .btn-outline{margin:12px 0 0 0}
+        }
+    </style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="bg-glow2"></div>
+
+<div class="container">
+    <nav>
+        <div class="logo">Forge <span>&</span> <em>Logic</em></div>
+        <a href="mailto:gabrielantoniojimenezmontiel@gmail.com">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>AI Sales Agents<br>that close <span>$5K/mo</span> deals<br>while you sleep</h1>
+        <p>We build autonomous AI sales systems for B2B agencies in the US. Lead research, personalized outreach, follow-ups, and pipeline management — fully automated.</p>
+        <a href="mailto:gabrielantoniojimenezmontiel@gmail.com?subject=AI%20Sales%20Agent%20Demo" class="btn">Get a Demo</a>
+        <a href="https://linkedin.com/in/gabrielantoniojimenezmontiel" class="btn btn-outline">LinkedIn</a>
+    </section>
+
+    <section class="services">
+        <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3>AI Sales Agent</h3>
+            <p>Autonomous lead generation, personalized email outreach, and follow-up sequencing. 4x pipeline volume in 30 days. $5,000/month.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>Modern, high-conversion websites for local businesses. Landing pages, business sites, and web apps. From $1,000.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📍</div>
+            <h3>Google Maps SEO</h3>
+            <p>Get your business on the map — literally. Google Business Profile optimization, local ranking, and reputation management. From $500/mo.</p>
+        </div>
+    </section>
+
+    <section class="process">
+        <h2>How <span>Forge & Logic</span> works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h4>Discovery</h4>
+                <p>We analyze your target market and build your ideal customer profile</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h4>Deploy</h4>
+                <p>Your AI Sales Agent goes live — researching, reaching out, and nurturing leads 24/7</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h4>Scale</h4>
+                <p>Meetings appear on your calendar. You close. We optimize. Repeat.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Ready to automate your sales?</h2>
+        <p>Villahermosa, Tabasco, Mexico — Serving clients across the US</p>
+        <a href="mailto:gabrielantoniojimenezmontiel@gmail.com">gabrielantoniojimenezmontiel@gmail.com</a><br>
+        <a href="https://linkedin.com/in/gabrielantoniojimenezmontiel" style="font-size:14px;margin-top:8px;display:inline-block">LinkedIn →</a>
+    </section>
+
+    <footer>
+        Forge & Logic — Villahermosa, Tabasco, Mexico
+    </footer>
+</div>
+</body>
+</html>
